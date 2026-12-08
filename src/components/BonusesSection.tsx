@@ -119,7 +119,7 @@ export default function BonusesSection() {
                 R$
               </span>
               <span className="font-playfair text-[40px] sm:text-[52px] font-bold text-[#E0C477] tracking-tight leading-none drop-shadow-[0_2px_14px_rgba(201,162,74,0.3)]">
-                37,90
+                {PRODUCT_CONFIG.priceValue}
               </span>
             </div>
             <span className="text-xs text-white/70 font-light block">
