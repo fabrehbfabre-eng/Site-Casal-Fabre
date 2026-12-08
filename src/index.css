@@ -55,6 +55,16 @@
   -webkit-text-fill-color: transparent;
 }
 
+/* Contraste consistente para todos os botões que levam ao checkout Kiwify */
+a[href^="https://pay.kiwify.com.br/"] {
+  color: #180B0E !important;
+}
+
+a[href^="https://pay.kiwify.com.br/"] span,
+a[href^="https://pay.kiwify.com.br/"] svg {
+  color: #180B0E !important;
+}
+
 /* 3D Book perspective styles */
 .perspective-1000 {
   perspective: 1000px;

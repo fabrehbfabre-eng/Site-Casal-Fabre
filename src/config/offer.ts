@@ -3,7 +3,7 @@
  * Altere aqui qualquer informação de checkout ou textos da oferta.
  */
 
-export const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/Nd0k7MP";
+export const KIWIFY_CHECKOUT_URL = "https://pay.kiwify.com.br/mStPafe";
 
 export const PRODUCT_CONFIG = {
   name: "O Prazer da Vida a Dois",
@@ -12,7 +12,8 @@ export const PRODUCT_CONFIG = {
   brand: "Casal Fabre",
   coAuthor: "Katia Fabre",
   checkoutUrl: KIWIFY_CHECKOUT_URL,
-  price: "R$ 37,90",
+  price: "R$ 27,90",
+  priceValue: "27,90",
   guaranteeDays: 7,
   chaptersCount: 15,
   bonusesCount: 12,
