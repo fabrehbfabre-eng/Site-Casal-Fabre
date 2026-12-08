@@ -83,7 +83,7 @@ export default function Hero() {
                     R$
                   </span>
                   <span className="font-playfair text-[40px] sm:text-[50px] font-bold text-[#E0C477] tracking-tight leading-none drop-shadow-[0_2px_12px_rgba(201,162,74,0.3)]">
-                    37,90
+                    {PRODUCT_CONFIG.priceValue}
                   </span>
                 </div>
                 <div className="flex items-center justify-center gap-2 pt-0.5">
